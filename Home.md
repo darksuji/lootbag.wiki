@@ -1,0 +1,5 @@
+Lootbag is [going to be] a web application to solve the perennial problem of loot distribution in RPGs.  No more spreadsheets or loot lists or slips of paper.  Just add everything the party finds to the bag as it happens, then drag items between characters.  Optionally, track what share of the total loot each character has received to help you distribute things evenly.
+
+The front end [probably will be] driven by [jQuery](https://jquery.com/) making requests of a JSON [[API|API Overview]].  That API exposes REST [[resources|API Resources]] that track all of the actual state.  The API is implemented in [Mojolicious](http://mojolicious.org/), which is a [Perl](http://perl.org) web application framework.  A [SQLite](https://www.sqlite.org/) storage backend should suffice for the anticipated usage.
+
+The coding style makes use of [`Moops`](https://metacpan.org/pod/Moops) and the tests are built on [`Test::Class::Moose`](https://metacpan.org/pod/Test::Class::Moose).
