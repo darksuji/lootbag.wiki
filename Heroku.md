@@ -1,0 +1,7 @@
+I am seriously considering learning how to deploy this app with Heroku.  This page tracks my thoughts towards that goal.  I am also considering doing deployment with BuildBot, though it is questionable if that's even necessary.  BuildBot would watch, what, the GitHub repo and deploy whenever there appeared a new release tag?  Figure that out.
+
+Also document it.
+
+Heroku requires a little additional structure in the repository, but not much.  There's also a `heroku local` command for running your processes on your dev box.  This might be desirable.
+
+For secrets management, I might write a [Vault](https://www.vaultproject.io/docs/index.html) dyno.
